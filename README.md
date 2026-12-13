@@ -163,7 +163,7 @@ Software Engineering
 ## Let's Connect
 
 <p align="center">
-  <a href="https://www.instagram.com/chef_tytialo" target="_blank">
+  <a href="https://www.instagram.com/chef_asterqt" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://github.com/tytialo091" target="_blank">
